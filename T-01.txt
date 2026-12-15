@@ -1,0 +1,11 @@
+Card Serial: T-01
+
+User Story:
+As an Employee
+I want to log in with my username and password
+So that I can access the system securely
+
+Acceptance Criteria:
+1. Employee can enter a username and password on the login page.
+2. A valid username and password opens the dashboard.
+3. An invalid username or password shows an error message.
